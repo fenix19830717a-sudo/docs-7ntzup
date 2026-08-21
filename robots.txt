@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wiki-if9yud.juragan89site.site/sitemap.xml
